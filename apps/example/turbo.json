@@ -1,0 +1,20 @@
+{
+  "extends": [
+    "//"
+  ],
+  "tasks": {
+    "build": {
+      "inputs": [
+        "$TURBO_EXTENDS$",
+        "!README.md",
+        "!vitest.config.ts"
+      ]
+    },
+    "dev": {
+      "dependsOn": [
+        "build",
+        "^build"
+      ]
+    }
+  }
+}
